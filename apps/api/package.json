@@ -1,0 +1,30 @@
+{
+  "name": "@wallet/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "build": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@hono/zod-openapi": "^1.6.4",
+    "@hono/zod-validator": "^0.9.1",
+    "@scalar/hono-api-reference": "^0.12.34",
+    "@wallet/booking-parser": "workspace:^",
+    "@wallet/claim-generator": "workspace:^",
+    "@wallet/contracts": "workspace:^",
+    "@wallet/database": "workspace:^",
+    "@wallet/flight-data": "workspace:^",
+    "@wallet/regulations": "workspace:^",
+    "@wallet/rights-engine": "workspace:^",
+    "better-auth": "^1.7.31",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.3",
+    "postal-mime": "^4.2.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "wrangler": "^4.176.0"
+  }
+}

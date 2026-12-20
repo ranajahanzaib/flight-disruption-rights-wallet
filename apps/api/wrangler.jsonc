@@ -1,0 +1,39 @@
+{
+  "name": "rights-wallet-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "ENVIRONMENT": "development",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rights-wallet",
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "r2_buckets": [
+    {
+      "binding": "EVIDENCE",
+      "bucket_name": "rights-wallet-evidence",
+    },
+  ],
+  "triggers": {
+    "crons": ["*/30 * * * *"],
+  },
+  "queues": {
+    "producers": [
+      {
+        "binding": "JOBS",
+        "queue": "rights-wallet-jobs",
+      },
+    ],
+    "consumers": [
+      {
+        "queue": "rights-wallet-jobs",
+        "max_batch_size": 20,
+      },
+    ],
+  },
+}

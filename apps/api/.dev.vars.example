@@ -1,0 +1,6 @@
+# Set a strong random secret before enabling accounts.
+AUTH_SECRET=
+AUTH_URL=http://localhost:8787
+
+# Optional domain configured for Cloudflare Email Routing.
+# INGEST_DOMAIN=
