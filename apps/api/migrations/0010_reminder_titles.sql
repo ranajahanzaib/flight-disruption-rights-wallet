@@ -1,0 +1,1 @@
+ALTER TABLE reminders ADD COLUMN title TEXT NOT NULL DEFAULT 'Reminder';
