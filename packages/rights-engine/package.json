@@ -1,0 +1,9 @@
+{
+  "name": "@wallet/rights-engine",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@wallet/regulations": "workspace:*"
+  }
+}
