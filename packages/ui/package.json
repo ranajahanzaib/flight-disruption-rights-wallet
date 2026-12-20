@@ -1,0 +1,19 @@
+{
+  "name": "@wallet/ui",
+  "private": true,
+  "type": "module",
+  "exports": "./src/button.tsx",
+  "peerDependencies": {
+    "react": "*"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19"
+  }
+}
