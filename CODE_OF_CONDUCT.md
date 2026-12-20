@@ -59,8 +59,10 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-[INSERT CONTACT METHOD].
+reported privately to the community leaders responsible for enforcement. Use the
+repository’s private [Security Advisories](../../security/advisories/new) channel
+when available, or contact a repository maintainer through a private channel
+listed on their profile. Please do not disclose personal information in public issues.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

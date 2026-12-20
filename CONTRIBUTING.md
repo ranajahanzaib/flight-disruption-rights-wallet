@@ -1,46 +1,28 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions are welcome. Please open an issue to discuss substantial changes before submitting a pull request.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Follow the local setup in [README.md](README.md). Run the checks before opening a pull request.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```sh
+pnpm typecheck
+pnpm test
+pnpm test:e2e
+pnpm --filter @wallet/web build
+pnpm --filter @wallet/api build
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+Install the Playwright browser with `pnpm exec playwright install chromium` before running browser tests.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Changes
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+- Include tests for changed behavior and regulatory boundaries.
+- Link primary sources for legal rules and document uncertainty.
+- Keep example journeys synthetic and remove private information from reports.
+- Do not commit credentials, private booking data or local environment files.
+- Use clear, descriptive commit messages and explain the purpose of each pull request.
+- Preserve third-party license notices when updating bundled data or fonts.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
-
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
-
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Report security vulnerabilities through the private channel described in [SECURITY.md](.github/SECURITY.md).
