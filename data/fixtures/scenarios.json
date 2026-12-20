@@ -1,0 +1,340 @@
+[
+  {
+    "title": "Short-haul EU delay",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 001",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Medium-haul late arrival",
+    "from_": "LIS",
+    "to": "HEL",
+    "flight": "DEMO 002",
+    "facts": {
+      "distanceKm": 3364,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Long-haul reduction",
+    "from_": "CDG",
+    "to": "LAX",
+    "flight": "DEMO 003",
+    "facts": {
+      "distanceKm": 9103,
+      "arrivalDelay": 210,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Early cancellation",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 004",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "cancellation",
+      "noticeDays": 20,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Last-minute cancellation",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 005",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "cancellation",
+      "noticeDays": 1,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "alternativeOffered": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Weather disruption",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 006",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "extraordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Single-ticket connection",
+    "from_": "LHR",
+    "to": "SIN",
+    "flight": "DEMO 007",
+    "facts": {
+      "distanceKm": 10883,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "UK",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Separate tickets require review",
+    "from_": "LHR",
+    "to": "SIN",
+    "flight": "DEMO 008",
+    "facts": {
+      "distanceKm": 10883,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "none",
+      "cause": "unknown",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": false
+    }
+  },
+  {
+    "title": "UK assessment",
+    "from_": "LHR",
+    "to": "MAD",
+    "flight": "DEMO 009",
+    "facts": {
+      "distanceKm": 1244,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "UK",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Overlapping regimes",
+    "from_": "LHR",
+    "to": "CDG",
+    "flight": "DEMO 010",
+    "facts": {
+      "distanceKm": 348,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "none",
+      "cause": "unknown",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Refund versus voucher",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 011",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "cancellation",
+      "noticeDays": 1,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "alternativeOffered": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Overnight disruption",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 012",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 620,
+      "departureDelay": 600,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Missing evidence",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 013",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": null,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "unknown",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "Before EU reform",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 014",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2027-10-22",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "After EU reform",
+    "from_": "CDG",
+    "to": "FCO",
+    "flight": "DEMO 015",
+    "facts": {
+      "distanceKm": 1101,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "EU",
+      "cause": "ordinary",
+      "disruption": "delay",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2027-10-23",
+      "intraEU": true,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  },
+  {
+    "title": "US cancellation refund",
+    "from_": "JFK",
+    "to": "LAX",
+    "flight": "DEMO 016",
+    "facts": {
+      "distanceKm": 3974,
+      "arrivalDelay": 205,
+      "departureDelay": 190,
+      "regime": "none",
+      "cause": "unknown",
+      "disruption": "cancellation",
+      "noticeDays": null,
+      "passengers": 1,
+      "settled": false,
+      "date": "2026-12-19",
+      "intraEU": false,
+      "passengerQualified": true,
+      "singleTicket": true
+    }
+  }
+]
